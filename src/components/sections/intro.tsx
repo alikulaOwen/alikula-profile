@@ -45,7 +45,6 @@ const Intro = () => {
             gravity={0.56}
             fontSize="1.5rem"
             mouseConstraintStiffness={0.9}
-        
           />
 
           {/* button */}
