@@ -10,7 +10,7 @@ const navlinks = [
 
 const Navbar = () => {
   return (
-    <nav className="flex  justify-between p-2 w-[75vw] border border-foreground/10 bg-foreground/2 backdrop-blur-md rounded-lg my-5 items-center fixed top-4 z-50">
+    <nav className="flex  justify-between p-2 w-[75vw] border border-foreground/10 bg-foreground/2 backdrop-blur-md rounded-lg my-5 items-center fixed top-0 z-50">
       {/* Navbar with links to sections */}
       {/* centered and glassmorphism style */}
 
